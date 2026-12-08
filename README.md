@@ -9,10 +9,10 @@
 
 ☕ 请食用：
 
-- [seed-fe-dev](https://github.com/seed-fe-dev) — Web 应用基础库与工具集
-- [Beyond Translate](https://beyond-translate.xinlu.ink/) — 浏览器翻译扩展，隐私优先、不追踪、成本可控、译文存档复用、界面精致，遥遥领先
-- [TinyTab](https://tinytab.xinlu.ink/) — 轻量级 macOS 窗口切换器
-- [Agent Nota](https://github.com/agent-nota) — AI Agent 工具集
+- [seed-fe-dev](https://github.com/seed-fe-dev) — Web 应用基础库
+- [Beyond Translate](https://beyond-translate.xinlu.ink/) — 一个真正的浏览器翻译扩展：隐私优先、不追踪、成本可控、译文存档复用、界面精致，遥遥领先
+- [TinyTab](https://tinytab.xinlu.ink/) — 轻量级 macOS 窗口切换器：Swift 语言开发，系统原生交互体验，语义单键直达，仅 1.05 MB
+- [Agent Nota](https://github.com/agent-nota)
   - [Agent Nota \ Providers](https://agent-nota.github.io/providers/)，AI 模型厂商清单
   - [Agent Nota \ Agents](https://agent-nota.github.io/providers/)，AI Agent 清单
   - [Agent Weave](https://agent-weave.xinlu.ink/)，中立权限规则集
